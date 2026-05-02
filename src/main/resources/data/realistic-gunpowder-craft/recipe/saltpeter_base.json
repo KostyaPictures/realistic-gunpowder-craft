@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:andesite",
+    "minecraft:rotten_flesh",
+    "minecraft:wheat"
+  ],
+  "result": {
+    "id": "realistic-gunpowder-craft:saltpeter_base",
+    "count": 2
+  }
+}

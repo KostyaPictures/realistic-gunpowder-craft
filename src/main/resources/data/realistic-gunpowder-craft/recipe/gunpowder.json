@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "realistic-gunpowder-craft:potassium_nitrate",
+    "realistic-gunpowder-craft:potassium_nitrate",
+    "realistic-gunpowder-craft:potassium_nitrate",
+    "realistic-gunpowder-craft:potassium_nitrate",
+    "realistic-gunpowder-craft:potassium_nitrate",
+    "minecraft:charcoal",
+    "minecraft:sulfur"
+  ],
+  "result": {
+    "id": "minecraft:gunpowder",
+    "count": 7
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smelting",
+  "experience": 2,
+  "cookingtime": 300,
+  "ingredient": "realistic-gunpowder-craft:saltpeter_base",
+  "result": {
+    "id": "realistic-gunpowder-craft:potassium_nitrate"
+  }
+}

@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "realistic-gunpowder-craft",
+	"version": "${version}",
+	"name": "Realistic Gunpowder Craft",
+	"description": "Takes gunpowder craft to another level with the new sulfur blocks\n\nandesite + rotten_flesh + wheat = saltpeter base\nsaltpeter base in furnace = potassium nitrate\n5x potassium nitrate + sulfur + charcoal = 7x gunpowder",
+	"authors": [
+		"Kostya_Pictures"
+	],
+	"contact": {
+		"homepage": "",
+		"sources": "https://github.com/"
+	},
+	"license": "ARR",
+	"icon": "assets/realistic-gunpowder-craft/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"kostya_pictures.realisticgunpowdercraft.RealisticGunpowderCraft"
+		],
+		"client": [
+			"kostya_pictures.realisticgunpowdercraft.client.RealisticGunpowderCraftClient"
+		]
+	},
+	"mixins": [
+		"realistic-gunpowder-craft.mixins.json",
+		{
+			"config": "realistic-gunpowder-craft.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.2",
+		"minecraft": "~26.2-",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
